@@ -1,0 +1,8 @@
+{
+  "doctype": "Report",
+  "name": "customsalesanalytic_report",
+  "ref_doctype": "Sales Invoice",
+  "report_type": "Script Report",
+  "is_standard": 1,
+  "module": "salescustomreorts"
+}
